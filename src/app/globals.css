@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-warm-bg: #FFF8F0;
+  --color-warm-text: #4A3728;
+  --color-warm-sub: #8B7355;
+  --color-warm-accent: #E8A87C;
+  --color-warm-card: #FFF0E0;
+  --color-dark-bg: #2C2C2C;
+  --color-dark-text: #E8E0D8;
+  --color-dark-sub: #A89888;
+  --color-dark-accent: #7A6B5D;
+  --color-dark-card: #3A3A3A;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overscroll-behavior: none;
+}
+
+@keyframes ring-progress {
+  from { stroke-dashoffset: var(--ring-circumference); }
+  to { stroke-dashoffset: 0; }
+}
